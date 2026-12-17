@@ -30,9 +30,11 @@ function RequireAdminAuth({ children }) {
   return children;
 }
 
+const routerBasename = import.meta.env.BASE_URL.replace(/\/+$/, '') || '/';
+
 export default function App() {
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <BrowserRouter basename={routerBasename}>
       <AuthProvider>
         <AppProvider>
           <ErrorBoundary>
