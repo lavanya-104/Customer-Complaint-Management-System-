@@ -1,0 +1,13 @@
+{
+  "name": "goodspace-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified runner for Goodspace Ecosystem Frontends & Backend",
+  "scripts": {
+    "start:all": "powershell -ExecutionPolicy Bypass -File ./start_ecosystem.ps1",
+    "dev": "npm run start:all",
+    "dev:customer": "npm run dev --prefix GoodSpace/Goodspace",
+    "dev:admin": "npm run dev --prefix ResolveAI/frontend",
+    "dev:backend": "powershell -Command \"cd backend; .\\venv\\Scripts\\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000 --reload\""
+  }
+}

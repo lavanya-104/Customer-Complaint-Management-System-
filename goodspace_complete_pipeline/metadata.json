@@ -1,0 +1,106 @@
+{
+  "project": "Goodspace AI Complaint Management",
+  "created_utc": "2026-10-22T06:57:35.483572+00:00",
+  "models": {
+    "nlp_complaint_classifier": {
+      "file": "models/nlp_complaint_classifier.joblib",
+      "original_variable": "loaded_model_v2",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "mlis_knn_classifier": {
+      "file": "models/mlis_knn_classifier.joblib",
+      "original_variable": "knn_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "mlis_naive_bayes_classifier": {
+      "file": "models/mlis_naive_bayes_classifier.joblib",
+      "original_variable": "nb_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "earlier_model": {
+      "file": "models/earlier_model.joblib",
+      "original_variable": "model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "goodspace_model": {
+      "file": "models/goodspace_model.joblib",
+      "original_variable": "goodspace_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "original_model": {
+      "file": "models/original_model.joblib",
+      "original_variable": "original_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "saved_model": {
+      "file": "models/saved_model.joblib",
+      "original_variable": "saved_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    },
+    "loaded_model": {
+      "file": "models/loaded_model.joblib",
+      "original_variable": "loaded_model",
+      "python_type": "sklearn.pipeline.Pipeline"
+    }
+  },
+  "datasets": {
+    "expanded_df": {
+      "file": "data/expanded_complaints.csv",
+      "rows": 86,
+      "columns": [
+        "message",
+        "complaint_type"
+      ]
+    },
+    "df": {
+      "file": "data/df.csv",
+      "rows": 86,
+      "columns": [
+        "message",
+        "complaint_type"
+      ]
+    },
+    "train_df": {
+      "file": "data/train_df.csv",
+      "rows": 21500,
+      "columns": [
+        "instruction",
+        "intent"
+      ]
+    },
+    "test_df": {
+      "file": "data/test_df.csv",
+      "rows": 5372,
+      "columns": [
+        "instruction",
+        "intent"
+      ]
+    }
+  },
+  "functions": {
+    "preprocess_complaint": {
+      "source_captured": true
+    },
+    "analyze_goodspace_ml": {
+      "source_captured": true
+    },
+    "analyze_complaint": {
+      "source_captured": true
+    },
+    "analyze_sentiment": {
+      "source_captured": true
+    },
+    "retrieve_similar_cases": {
+      "source_captured": true
+    }
+  },
+  "sentiment": {
+    "model_id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "weights_embedded": false,
+    "note": "Download pretrained weights when loading, or save them separately."
+  },
+  "notebook_history": {
+    "file": "source/colab_cell_history.py",
+    "cell_count": 73
+  }
+}

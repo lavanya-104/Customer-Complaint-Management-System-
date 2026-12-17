@@ -1,0 +1,87 @@
+message,complaint_type
+My wooden chair arrived with a broken leg,damaged_product
+The table I received is cracked,damaged_product
+My aroma diffuser stopped working after two days,damaged_product
+The lamp arrived shattered in the box,damaged_product
+The furniture has scratches and dents,damaged_product
+My desk was damaged during delivery,damaged_product
+The product is broken and unusable,damaged_product
+The chair armrest is damaged,damaged_product
+I received the wrong lamp,wrong_item
+You sent me a chair instead of a table,wrong_item
+The product delivered is different from my order,wrong_item
+I ordered a diffuser but received a wall light,wrong_item
+This is not the product I purchased,wrong_item
+The color of the delivered item is not what I ordered,wrong_item
+I received someone else's product,wrong_item
+The wrong furniture item was delivered,wrong_item
+One item is missing from my package,missing_item
+I ordered three items but received only two,missing_item
+The lamp was missing from the delivery,missing_item
+My package arrived without the accessories,missing_item
+Part of my order was not included,missing_item
+I did not receive one of the products I paid for,missing_item
+The box is missing the table hardware,missing_item
+My order is incomplete,missing_item
+My order has not arrived yet,delivery_issue
+The delivery is delayed by several days,delivery_issue
+Where is my furniture order,delivery_issue
+The tracking status has not changed,delivery_issue
+My package has not been delivered,delivery_issue
+The delivery person could not find my address,delivery_issue
+I was told my order would arrive yesterday,delivery_issue
+My shipment is stuck in transit,delivery_issue
+The payment was deducted but my order was not placed,payment_issue
+My card was charged twice,payment_issue
+I paid for my order but the payment shows as failed,payment_issue
+The checkout payment is not working,payment_issue
+I was charged the wrong amount,payment_issue
+My online payment failed,payment_issue
+The transaction was deducted from my bank account,payment_issue
+I cannot complete payment for my order,payment_issue
+I want a refund for the damaged table,refund_request
+Please return my money for this product,refund_request
+My refund has been pending for two weeks,refund_request
+When will I receive my refund,refund_request
+I want my money back for the item I returned,refund_request
+The refund has not reached my bank account,refund_request
+Please reimburse me for the cancelled order,refund_request
+I have not received the refund for my purchase,refund_request
+The bookshelf arrived with a broken shelf,damaged_product
+My lamp has a cracked base,damaged_product
+The diffuser is damaged and will not turn on,damaged_product
+The chair arrived with a torn seat,damaged_product
+My table has a deep scratch on its surface,damaged_product
+The product was broken when I opened the box,damaged_product
+I ordered a black lamp but received a white one,wrong_item
+The package contains a different product than ordered,wrong_item
+You delivered a bookshelf instead of a desk,wrong_item
+This is the wrong model of diffuser,wrong_item
+The item in the box does not match my order,wrong_item
+I received the wrong furniture piece,wrong_item
+My order contains fewer items than I purchased,missing_item
+I paid for three products but only two arrived,missing_item
+One of the items listed on my invoice is missing,missing_item
+The box arrived without one of my ordered lamps,missing_item
+Some products from my order were not included,missing_item
+I received only part of my furniture order,missing_item
+The delivery contains fewer products than my receipt,missing_item
+An item I paid for is absent from the package,missing_item
+My shipment has been delayed for five days,delivery_issue
+The tracking page says in transit for too long,delivery_issue
+My furniture has not arrived on the promised date,delivery_issue
+The courier has not delivered my package,delivery_issue
+My order is stuck at the delivery facility,delivery_issue
+I still haven't received my shipment,delivery_issue
+I was charged but received no order confirmation,payment_issue
+The checkout page charged me twice,payment_issue
+My payment transaction failed after money was deducted,payment_issue
+The website won't accept my card payment,payment_issue
+The amount charged is higher than my order total,payment_issue
+My bank shows a debit but the store says unpaid,payment_issue
+Please refund the money for my returned chair,refund_request
+I am still waiting for my cancelled order refund,refund_request
+The refund for my damaged lamp has not arrived,refund_request
+Please return the amount charged for this product,refund_request
+My refund was approved but the money is missing,refund_request
+I need reimbursement for the item I sent back,refund_request
